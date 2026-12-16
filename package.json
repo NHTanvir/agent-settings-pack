@@ -1,0 +1,41 @@
+{
+  "name": "agent-settings-pack",
+  "version": "0.1.0",
+  "description": "Safe permission settings for Claude Code, Codex CLI and Gemini CLI from one policy, with an audit command.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "agent-settings-pack": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "claude-code",
+    "codex-cli",
+    "gemini-cli",
+    "permissions",
+    "security",
+    "settings",
+    "ai-agents"
+  ]
+}
